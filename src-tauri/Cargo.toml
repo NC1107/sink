@@ -34,7 +34,7 @@ nnnoiseless = { version = "0.5", default-features = false }
 sha2 = "0.11"
 libc = "0.2"
 # Global hotkeys: the XDG portal on Wayland, direct X11 grabs as the fallback.
-ashpd = { version = "0.13", default-features = false, features = ["tokio", "global_shortcuts"] }
-global-hotkey = "0.9"
+ashpd = { version = "0.14", default-features = false, features = ["tokio", "global_shortcuts"] }
+global-hotkey = "0.10"
 futures-util = { version = "0.3", default-features = false, features = ["std"] }
 tokio = { version = "1", default-features = false, features = ["macros", "time"] }
